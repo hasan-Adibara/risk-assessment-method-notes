@@ -1,0 +1,20 @@
+# Risk assessment -- the register as a live evidence pull, not a filing
+# cabinet. Re-derive likelihood from triggers, decay stale scores.
+#
+# Recipe (VM or container, reproducible in under 30 minutes):
+#   docker compose up -d register
+#   docker compose exec register python /lab/revalue.py
+#
+# Uses today's clock for half-life math, so run it with the system date set
+# inside the lab window described in the fixture comments.
+
+services:
+  register:
+    image: python:3.12-alpine
+    container_name: risk-register
+    working_dir: /lab
+    volumes:
+      - ../v5-poc/risk-assessment-method-notes-poc.py:/lab/revalue.py:ro
+      - ./risk-assessment-method-notes-fixture:/lab/fixture:ro
+    command: >
+      sh -c "python /lab/revalue.py /lab/fixture/register.csv"
