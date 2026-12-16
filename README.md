@@ -147,12 +147,12 @@ v5-lab/risk-assessment-method-notes-lab.yml runs the re-valuation in a stock pyt
 
 **Hasan Adibara** -- Pentest Team Lead (MTN Irancell), Red Team Operations, Web & Network Penetration Testing. PTES / OWASP / MITRE ATT&CK.
 
-## The senior layer
+## Where this gets hard
 
-### Where it breaks at scale
+### When the estate gets big
 Qualitative matrices are the shared language; the senior surface is *calibration honesty* — a 5x5 heat map's numbers are ordinal opinions, and decisions priced as if they were cardinal values produce confidently wrong prioritization. The senior practice is treating likelihood/impact scoring as a forecast discipline: record predictions, score their outcomes, and calibrate the estimators, because an organization's risk scores are only as good as the demonstrated accuracy of the people producing them.
 
-### The advanced variant
+### Going deeper
 Two disciplines past the matrix: *loss-magnitude anchoring* (replace "high impact" with a range of real loss events — regulatory, operational, reputational — expressed in the client's currency; ranges, not points, because false precision is the method's cardinal sin), and *the scenario-based bridge* (connect the abstract register to concrete attack-path scenarios from the technical repos — a risk register entry that cannot name one realistic scenario that realizes it has not been assessed, it has been labeled). The advanced output is a register whose every row survives the question "what would have to be true for this to happen?"
 
 ### The hand-off
